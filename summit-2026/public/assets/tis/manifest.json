@@ -1046,5 +1046,25 @@
    }
   ],
   "synthetic": true
+ },
+ {
+  "slug": "dialogue-barczynski",
+  "alt": "Prof. Marcin Barczynski of Jagiellonian University, Krakow, presenting the international endocrine surgery perspective on Day 1",
+  "focal": "50% 45%",
+  "role": "feature",
+  "aspect": 1.5,
+  "width": 1600,
+  "height": 1067,
+  "sources": [
+   {
+    "w": 900,
+    "file": "dialogue-barczynski-900.webp"
+   },
+   {
+    "w": 1600,
+    "file": "dialogue-barczynski-1600.webp"
+   }
+  ],
+  "synthetic": false
  }
 ]
