@@ -1,0 +1,1050 @@
+[
+ {
+  "slug": "hero-day2-hall",
+  "alt": "A wide view of the Day 2 hall at Holiday Inn Aerocity, delegates seated at round tables with the lit TIS 2026 stage beyond",
+  "focal": "50% 42%",
+  "role": "hero",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 1280,
+    "file": "hero-day2-hall-1280.webp"
+   },
+   {
+    "w": 1920,
+    "file": "hero-day2-hall-1920.webp"
+   },
+   {
+    "w": 2560,
+    "file": "hero-day2-hall-2560.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "overview-hall",
+  "alt": "The Day 2 stage mid-session, with the interactive case quiz on the main screen and delegates seated at tables",
+  "focal": "50% 50%",
+  "role": "feature",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 800,
+    "file": "overview-hall-800.webp"
+   },
+   {
+    "w": 1400,
+    "file": "overview-hall-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "day1-session",
+  "alt": "The Day 1 seminar room at Medanta with the stage, screen and TIS 2026 banners",
+  "focal": "50% 45%",
+  "role": "feature",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 800,
+    "file": "day1-session-800.webp"
+   },
+   {
+    "w": 1400,
+    "file": "day1-session-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "day1-question",
+  "alt": "A delegate putting a question to the faculty from the floor on Day 1",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "day1-question-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "day1-question-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "day2-podium",
+  "alt": "A speaker presenting from the Day 2 podium against the TIS 2026 stage screen",
+  "focal": "50% 45%",
+  "role": "feature",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 800,
+    "file": "day2-podium-800.webp"
+   },
+   {
+    "w": 1400,
+    "file": "day2-podium-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "day2-wide",
+  "alt": "The Day 2 stage mid-session, slides on the main screen",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "day2-wide-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "day2-wide-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "science-technique",
+  "alt": "A Day 1 lecture slide on microwave energy, the antenna and the moving-shot technique",
+  "focal": "50% 40%",
+  "role": "feature",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 800,
+    "file": "science-technique-800.webp"
+   },
+   {
+    "w": 1400,
+    "file": "science-technique-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "panel-wide",
+  "alt": "The Day 1 multidisciplinary panel on radioiodine versus ablation, seen from the floor",
+  "focal": "50% 45%",
+  "role": "feature",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 900,
+    "file": "panel-wide-900.webp"
+   },
+   {
+    "w": 1600,
+    "file": "panel-wide-1600.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "panel-stage",
+  "alt": "Panellists on the Day 1 stage during the radioiodine versus ablation discussion",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "panel-stage-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "panel-stage-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "audience-day2",
+  "alt": "Delegates seated at round tables during a Day 2 session",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "audience-day2-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "audience-day2-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "audience-engaged",
+  "alt": "Two delegates following a lecture closely on Day 2",
+  "focal": "50% 35%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "audience-engaged-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "audience-engaged-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "faculty-podium",
+  "alt": "Dr Haimanti Sarin presenting at the Day 2 podium",
+  "focal": "50% 35%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "faculty-podium-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "faculty-podium-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "faculty-baijal",
+  "alt": "Dr S. S. Baijal opening the meeting on Day 1",
+  "focal": "50% 35%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "faculty-baijal-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "faculty-baijal-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "question-floor",
+  "alt": "A delegate asking a question from the floor during a Day 2 session",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "question-floor-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "question-floor-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "question-mic",
+  "alt": "Delegates at the floor microphone during the Day 2 discussion",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "question-mic-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "question-mic-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "zoom-lecture",
+  "alt": "An international faculty member joining the Day 1 programme by video link",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "zoom-lecture-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "zoom-lecture-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "registration",
+  "alt": "The TIS 2026 registration desk on the morning of Day 1",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "registration-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "registration-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "team-backdrop",
+  "alt": "Members of the organising team at the TIS 2026 backdrop",
+  "focal": "50% 35%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "team-backdrop-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "team-backdrop-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "team-group",
+  "alt": "The organising team photographed together on Day 2",
+  "focal": "50% 35%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "team-group-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "team-group-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "quiz-winners",
+  "alt": "The interactive case quiz winners announced on Day 2",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "quiz-winners-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "quiz-winners-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "group-photo",
+  "alt": "Faculty, delegates and the organising team photographed together on the TIS 2026 stage at the close of the meeting",
+  "focal": "50% 45%",
+  "role": "feature",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 900,
+    "file": "group-photo-900.webp"
+   },
+   {
+    "w": 1600,
+    "file": "group-photo-1600.webp"
+   },
+   {
+    "w": 2200,
+    "file": "group-photo-2200.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "scrubs-corridor",
+  "alt": "Organisers in scrubs outside the Day 1 workshop area at Medanta",
+  "focal": "50% 35%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "scrubs-corridor-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "scrubs-corridor-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "audience-day1",
+  "alt": "Delegates seated at round tables during a Day 1 session",
+  "focal": "50% 50%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "audience-day1-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "audience-day1-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "day2-tae",
+  "alt": "The Day 2 session on the role of trans-arterial embolization in thyroid nodules",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "day2-tae-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "day2-tae-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d1-open",
+  "alt": "A Day 1 session under way in the Medanta seminar room",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d1-open-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d1-open-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d1-speaker",
+  "alt": "A faculty member presenting from the Day 1 podium",
+  "focal": "50% 35%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d1-speaker-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d1-speaker-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d1-chairs",
+  "alt": "Session chairs at the Day 1 top table",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d1-chairs-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d1-chairs-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d1-mwa",
+  "alt": "A Day 1 lecture on microwave ablation technique",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d1-mwa-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d1-mwa-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d1-panel2",
+  "alt": "The Day 1 panel discussion with the audience",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d1-panel2-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d1-panel2-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d1-floor",
+  "alt": "A delegate contributing from the floor on Day 1",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d1-floor-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d1-floor-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d1-aud2",
+  "alt": "Delegates during a Day 1 session",
+  "focal": "50% 50%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d1-aud2-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d1-aud2-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d2-daytwo",
+  "alt": "The Day 2 opening slide on the main stage screen",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d2-daytwo-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d2-daytwo-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d2-fireside",
+  "alt": "A seated discussion on the Day 2 stage",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d2-fireside-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d2-fireside-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d2-tirads",
+  "alt": "The Day 2 session on structured ultrasound reporting",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d2-tirads-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d2-tirads-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d2-q",
+  "alt": "A delegate raising a point from the floor on Day 2",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d2-q-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d2-q-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d2-ptmc",
+  "alt": "The Day 2 session on ablation versus surgery for papillary microcarcinoma",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d2-ptmc-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d2-ptmc-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-d2-close",
+  "alt": "Closing remarks on the Day 2 stage",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-d2-close-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-d2-close-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-aud-d1a",
+  "alt": "Delegates in scrubs seated before a Day 1 session",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-aud-d1a-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-aud-d1a-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-aud-d1b",
+  "alt": "A wide view of the Day 1 room from the back",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-aud-d1b-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-aud-d1b-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-aud-d2a",
+  "alt": "Delegates seated through a Day 2 session",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-aud-d2a-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-aud-d2a-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-aud-d2b",
+  "alt": "Delegates at a table during the Day 2 afternoon",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-aud-d2b-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-aud-d2b-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-aud-d2c",
+  "alt": "Delegates following the Day 2 programme",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-aud-d2c-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-aud-d2c-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-team-desk",
+  "alt": "The registration desk during Day 1",
+  "focal": "50% 45%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-team-desk-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-team-desk-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-team-net",
+  "alt": "Faculty in conversation between Day 2 sessions",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-team-net-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-team-net-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-team-crew",
+  "alt": "The organising team at Holiday Inn Aerocity on Day 2",
+  "focal": "50% 40%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-team-crew-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-team-crew-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "gal-team-back2",
+  "alt": "Organising team members at the TIS 2026 backdrop",
+  "focal": "50% 35%",
+  "role": "gallery",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 640,
+    "file": "gal-team-back2-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "gal-team-back2-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "workshop-ill-1",
+  "alt": "Illustration of the phantom-based hands-on workshop: an instructor demonstrating ultrasound-guided technique to participants",
+  "focal": "50% 50%",
+  "role": "illustration",
+  "aspect": 1.3333,
+  "width": 1448,
+  "height": 1086,
+  "sources": [
+   {
+    "w": 640,
+    "file": "workshop-ill-1-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "workshop-ill-1-1400.webp"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "slug": "workshop-ill-2",
+  "alt": "Illustration of the phantom-based hands-on workshop: an instructor demonstrating ultrasound-guided technique to participants",
+  "focal": "50% 50%",
+  "role": "illustration",
+  "aspect": 1.3333,
+  "width": 1448,
+  "height": 1086,
+  "sources": [
+   {
+    "w": 640,
+    "file": "workshop-ill-2-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "workshop-ill-2-1400.webp"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "slug": "workshop-ill-3",
+  "alt": "Illustration of the phantom-based hands-on workshop: an instructor demonstrating ultrasound-guided technique to participants",
+  "focal": "50% 50%",
+  "role": "illustration",
+  "aspect": 0.75,
+  "width": 1086,
+  "height": 1448,
+  "sources": [
+   {
+    "w": 640,
+    "file": "workshop-ill-3-640.webp"
+   },
+   {
+    "w": 1086,
+    "file": "workshop-ill-3-1086.webp"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "slug": "workshop-ill-4",
+  "alt": "Illustration of the phantom-based hands-on workshop: an instructor demonstrating ultrasound-guided technique to participants",
+  "focal": "50% 50%",
+  "role": "illustration",
+  "aspect": 0.75,
+  "width": 1086,
+  "height": 1448,
+  "sources": [
+   {
+    "w": 640,
+    "file": "workshop-ill-4-640.webp"
+   },
+   {
+    "w": 1086,
+    "file": "workshop-ill-4-1086.webp"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "slug": "workshop-ill-5",
+  "alt": "Illustration of the phantom-based hands-on workshop: an instructor demonstrating ultrasound-guided technique to participants",
+  "focal": "50% 50%",
+  "role": "illustration",
+  "aspect": 1.3333,
+  "width": 1448,
+  "height": 1086,
+  "sources": [
+   {
+    "w": 640,
+    "file": "workshop-ill-5-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "workshop-ill-5-1400.webp"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "slug": "workshop-ill-6",
+  "alt": "Illustration of the phantom-based hands-on workshop: an instructor demonstrating ultrasound-guided technique to participants",
+  "focal": "50% 50%",
+  "role": "illustration",
+  "aspect": 1.3333,
+  "width": 1448,
+  "height": 1086,
+  "sources": [
+   {
+    "w": 640,
+    "file": "workshop-ill-6-640.webp"
+   },
+   {
+    "w": 1400,
+    "file": "workshop-ill-6-1400.webp"
+   }
+  ],
+  "synthetic": true
+ }
+]

@@ -9,7 +9,8 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         program: resolve(__dirname, 'program.html'),
-        register: resolve(__dirname, 'register.html')
+        register: resolve(__dirname, 'register.html'),
+        gallery: resolve(__dirname, 'gallery.html')
       }
     }
   }
