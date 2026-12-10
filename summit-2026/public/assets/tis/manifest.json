@@ -384,26 +384,6 @@
   "synthetic": false
  },
  {
-  "slug": "quiz-winners",
-  "alt": "The interactive case quiz winners announced on Day 2",
-  "focal": "50% 40%",
-  "role": "gallery",
-  "aspect": 1.5,
-  "width": 6192,
-  "height": 4128,
-  "sources": [
-   {
-    "w": 640,
-    "file": "quiz-winners-640.webp"
-   },
-   {
-    "w": 1400,
-    "file": "quiz-winners-1400.webp"
-   }
-  ],
-  "synthetic": false
- },
- {
   "slug": "group-photo",
   "alt": "Faculty, delegates and the organising team photographed together on the TIS 2026 stage at the close of the meeting",
   "focal": "50% 45%",
@@ -1046,5 +1026,85 @@
    }
   ],
   "synthetic": true
+ },
+ {
+  "slug": "quiz-stage",
+  "alt": "Dr. Varun Yadav at the podium as the interactive quiz opens, the join screen and game PIN on the main screen behind him",
+  "focal": "50% 50%",
+  "role": "feature",
+  "aspect": 1.3333,
+  "width": 5504,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 900,
+    "file": "quiz-stage-900.webp"
+   },
+   {
+    "w": 1400,
+    "file": "quiz-stage-1400.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "quiz-floor",
+  "alt": "Two delegates joining the quiz on a mobile phone from the floor",
+  "focal": "50% 50%",
+  "role": "feature",
+  "aspect": 1.6,
+  "width": 6192,
+  "height": 3870,
+  "sources": [
+   {
+    "w": 640,
+    "file": "quiz-floor-640.webp"
+   },
+   {
+    "w": 900,
+    "file": "quiz-floor-900.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "quiz-audience",
+  "alt": "Delegates at their tables with phones in hand during the quiz",
+  "focal": "50% 50%",
+  "role": "feature",
+  "aspect": 1.6,
+  "width": 6192,
+  "height": 3870,
+  "sources": [
+   {
+    "w": 640,
+    "file": "quiz-audience-640.webp"
+   },
+   {
+    "w": 900,
+    "file": "quiz-audience-900.webp"
+   }
+  ],
+  "synthetic": false
+ },
+ {
+  "slug": "quiz-winners",
+  "alt": "The three quiz winners on stage on Day 2, the results screen behind them",
+  "focal": "50% 50%",
+  "role": "feature",
+  "aspect": 1.5,
+  "width": 6192,
+  "height": 4128,
+  "sources": [
+   {
+    "w": 900,
+    "file": "quiz-winners-900.webp"
+   },
+   {
+    "w": 1600,
+    "file": "quiz-winners-1600.webp"
+   }
+  ],
+  "synthetic": false
  }
 ]
