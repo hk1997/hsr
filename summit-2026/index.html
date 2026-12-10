@@ -222,6 +222,18 @@ h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.1;margin:0;let
 .theme-n{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--gold-lt);
   display:block;margin-bottom:13px}
 
+/* ---------- quiz results ---------- */
+.qz-res{list-style:none;margin:14px 0 0;padding:0}
+.qz-res li{display:flex;gap:16px;align-items:baseline;padding:14px 0;
+  border-top:1px solid rgba(21,33,31,.14)}
+.qz-res li:first-child{border-top:0;padding-top:0}
+.qz-res .pl{flex:0 0 auto;min-width:40px;font-family:var(--mono);font-size:10px;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.qz-res .nm{font-family:var(--serif);font-size:clamp(16px,1.25vw,18.5px);
+  color:var(--ink);line-height:1.35}
+.qz-res .af{display:block;font-family:var(--sans);font-size:12.5px;
+  letter-spacing:.01em;color:var(--ink-soft);margin-top:4px}
+
 /* ---------- workshop ---------- */
 .ws-grid{display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:auto auto;
   gap:clamp(10px,1.3vw,18px);margin-top:clamp(32px,4vw,56px)}
@@ -654,12 +666,15 @@ h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.1;margin:0;let
              alt="The three quiz winners on stage on Day 2, the results screen behind them">
       </div>
       <div class="split-body">
-        <p class="eyebrow">The Leaderboard</p>
-        <div class="body-copy">
-          <p>Three winners were called to the stage when the standings were announced later that
-             morning &mdash; listed, as they had played, under the names they had entered on their
-             own phones.</p>
-        </div>
+        <p class="eyebrow">Quiz Results</p>
+        <ol class="qz-res">
+          <li><span class="pl">1st</span><span class="nm">Dr. Sanchita Gupta
+              <span class="af">AIIMS, New Delhi</span></span></li>
+          <li><span class="pl">2nd</span><span class="nm">Dr. Mukul Yadav
+              <span class="af">Sir Ganga Ram Hospital, New Delhi</span></span></li>
+          <li><span class="pl">3rd</span><span class="nm">Dr. Apoorva Batra
+              <span class="af">Fortis Memorial Research Institute, Gurgaon</span></span></li>
+        </ol>
       </div>
     </div>
 
